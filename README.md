@@ -16,7 +16,8 @@ Rebased 基于 IntelliJ 平台，但没有内置中文。JetBrains 官方「中�
 
 脚本 [`scripts/make-zh-pack.sh`](scripts/make-zh-pack.sh) 完成以上全部工作；工作流 [`.github/workflows/build-zh.yml`](.github/workflows/build-zh.yml) 在 Rebased 发布新版时自动运行并把产物发布到本仓库的 Release。
 
-> 已验证：用本脚本对 Rebased **1.1.23** 重建的 jar，与社区维护者预编译的 jar **SHA256 完全一致**（`bd916d32…88ca4`）。
+> [!NOTE]
+> 我已经没有在使用 Rebased 了，如果有任何兼容问题，在 issues 上直接 @我，否则我可能很久才会看见
 
 ## 自动构建（GitHub Actions）
 
